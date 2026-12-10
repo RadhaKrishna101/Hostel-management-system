@@ -122,4 +122,53 @@ src/main/resources/
     js/app.js
 ```
 
+
+## Output / Results (Screenshots)
+
+Screenshots of the running application. Image files are stored in the `evidence/` folder.
+
+### 1. Home page (student list)
+![Home page](evidence/01-home-page.png)
+
+### 2. Add student
+![Add student](evidence/02-add-student.png)
+
+### 3. Edit student
+![Edit student](evidence/03-edit-student.png)
+
+### 4. Delete student
+![Delete student](evidence/04-delete-student.png)
+
+### 5. Report: pending fees
+![Pending fees report](evidence/05-report-pending-fees.png)
+
+### 6. Report: room occupants
+![Room report](evidence/06-report-room.png)
+
+### 7. Report: admissions by date range
+![Admissions report](evidence/07-report-admissions.png)
+
+### 8. Validation errors (invalid name, negative fees, paid > total)
+![Validation](evidence/08-validation-errors.png)
+
+### 9. MySQL table rows
+![MySQL rows](evidence/09-mysql-rows.png)
+
+## Evaluation checklist / evidence
+
+Before submission:
+1. Start MySQL and the Spring Boot application.
+2. Add at least two students using the browser form.
+3. Verify rows in MySQL with `SELECT * FROM HostelStudents;`.
+4. Test edit, delete, pending-fees report, room report, and admission date-range report.
+5. Test invalid names, negative fees, paid fees greater than total, and a non-existing student ID.
+6. Capture your own screenshots of the running UI, database rows, and report outputs and place them in an `evidence/` folder. Screenshots are intentionally not fabricated or pre-filled because they must show your actual live execution.
+
+## Notes
+
+- Bootstrap is loaded from its official CDN; an internet connection is needed to display Bootstrap styling.
+- This project uses standard Spring Boot 3 / Jakarta Validation imports and Java 17.
+- No mock in-memory arrays are used as the final data store; records are persisted in MySQL.
+
+
 - 
