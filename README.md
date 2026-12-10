@@ -146,7 +146,8 @@ Screenshots of the running application. Image files are stored in the `evidence/
  
 
 ### 5. Report: pending fees
-![Pending fees report](evidence/05-report-pending-fees.png)
+<img width="1735" height="641" alt="h4" src="https://github.com/user-attachments/assets/ff70fe99-c3e7-45cc-b89f-99d7d6e40077" />
+
 
 ### 6. Report: room occupants
 ![Room report](evidence/06-report-room.png)
