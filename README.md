@@ -65,4 +65,61 @@ Base URL: `/api/v1/hostel-students`
 | GET | `/api/v1/hostel-students/reports/room?roomNo=A-101` | Occupants of a room | 200 OK |
 | GET | `/api/v1/hostel-students/reports/admissions?start=2026-01-01&end=2026-12-31` | Admissions in date range | 200 OK |
 
+The plural, hyphenated resource URI is used consistently. The initial table in the
+provided notes contains spaces in `hostel students`; spaces are not valid path
+separators, so the normalized `/hostel-students` path from the backend explanation
+is implemented.
+
+### Example POST JSON
+
+```json
+{
+  "studentName": "Radha",
+  "roomNumber": "A-101",
+  "admissionDate": "2026-06-01",
+  "totalFees": 50000.00,
+  "feesPaid": 30000.00
+}
+```
+
+`pendingFees` is returned in the response and is calculated by the backend as
+`totalFees - feesPaid`; do not send it as an authoritative value.
+
+## Validation and UI behaviour
+
+- Student name accepts English letters only (`A-Z`, `a-z`), with no spaces, digits,
+  or symbols. JavaScript `keydown` and `input` event listeners handle typing and
+  pasted text; backend DTO validation enforces the same rule.
+- Room number is selected from a dropdown, not entered as free text. Current sample
+  choices are A-101 to A-110 and B-101 to B-110. Update the HTML dropdown if your
+  instructor provides an official room list.
+- Room number format is validated on the backend using `^[A-Z]-[0-9]{3}$`.
+- Fee values must be non-negative; fees paid cannot exceed total fees.
+- Admission date cannot be in the future.
+- Missing IDs return 404; invalid data returns 400; successful create/update/delete
+  return 201/200/204 respectively.
+- The UI includes a responsive table, add/edit form, delete confirmation, refresh,
+  and all three report controls.
+
+## Project structure
+
+```text
+src/main/java/com/example/hostelmanagementsystem/
+  controller/HostelController.java
+  dto/HostelStudentDTO.java
+  entity/HostelStudent.java
+  exception/GlobalExceptionHandler.java
+  exception/ResourceNotFoundException.java
+  repository/HostelRepository.java
+  service/HostelService.java
+  service/impl/HostelServiceImpl.java
+  HostelManagementSystemApplication.java
+src/main/resources/
+  application.properties
+  static/
+    index.html
+    css/style.css
+    js/app.js
+```
+
 - 
