@@ -133,7 +133,8 @@ Screenshots of the running application. Image files are stored in the `evidence/
 ![Home page](evidence/01-home-page.png)
 
 ### 2. Add student
-![Add student](evidence/02-add-student.png)
+<img width="1891" height="967" alt="h1" src="https://github.com/user-attachments/assets/47271c1f-808d-4407-ae19-93df8212abea" />
+
 
 ### 3. Edit student
 ![Edit student](evidence/03-edit-student.png)
