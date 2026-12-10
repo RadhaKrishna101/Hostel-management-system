@@ -141,6 +141,7 @@ Screenshots of the running application. Image files are stored in the `evidence/
 
 
 ### 4. Delete student
+<img width="1895" height="966" alt="h3" src="https://github.com/user-attachments/assets/1c0c721e-8ad1-40d7-85b6-ac842b0f6f30" />
 ![Delete student](evidence/04-delete-student.png)
  
 
