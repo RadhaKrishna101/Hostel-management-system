@@ -154,7 +154,8 @@ Screenshots of the running application. Image files are stored in the `evidence/
 
 
 ### 7. Report: admissions by date range
-![Admissions report](evidence/07-report-admissions.png)
+<img width="1775" height="564" alt="h6" src="https://github.com/user-attachments/assets/3574ed87-7f0b-4bb0-96da-fd1c9d740d91" />
+
 
 ### 8. Validation errors (invalid name, negative fees, paid > total)
 ![Validation](evidence/08-validation-errors.png)
