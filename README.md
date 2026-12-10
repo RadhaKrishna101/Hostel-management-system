@@ -1,3 +1,4 @@
+<img width="1891" height="967" alt="h1" src="https://github.com/user-attachments/assets/014ef29c-d992-49bb-b093-8702681ae175" />
 # Hostel Management System
 
 A complete mini-project starter built to the supplied specifications:
@@ -7,6 +8,7 @@ A complete mini-project starter built to the supplied specifications:
 - Full CRUD and pending-fees, room-occupant, and admission-date reports
 
 ## Important schema clarification
+
 
 The supplied schema lists `FeesPaid` and `PendingFees`, while the business rule says:
 `PendingFees = TotalFees - FeesPaid`. That calculation cannot be performed unless the
