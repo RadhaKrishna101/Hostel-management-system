@@ -150,7 +150,8 @@ Screenshots of the running application. Image files are stored in the `evidence/
 
 
 ### 6. Report: room occupants
-![Room report](evidence/06-report-room.png)
+<img width="1716" height="406" alt="h5" src="https://github.com/user-attachments/assets/dac544df-186b-4470-9682-ac6eee0b45bc" />
+
 
 ### 7. Report: admissions by date range
 ![Admissions report](evidence/07-report-admissions.png)
