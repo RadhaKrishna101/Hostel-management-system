@@ -1,4 +1,4 @@
-<img width="1891" height="967" alt="h1" src="https://github.com/user-attachments/assets/014ef29c-d992-49bb-b093-8702681ae175" />
+ 
 # Hostel Management System
 
 A complete mini-project starter built to the supplied specifications:
