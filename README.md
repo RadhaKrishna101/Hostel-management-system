@@ -137,10 +137,12 @@ Screenshots of the running application. Image files are stored in the `evidence/
 
 
 ### 3. Edit student
-![Edit student](evidence/03-edit-student.png)
+<img width="1905" height="962" alt="h2" src="https://github.com/user-attachments/assets/d5e7f9c2-8ca3-411e-a2d1-3a0be55c34b0" />
+
 
 ### 4. Delete student
 ![Delete student](evidence/04-delete-student.png)
+ 
 
 ### 5. Report: pending fees
 ![Pending fees report](evidence/05-report-pending-fees.png)
